@@ -1,0 +1,12 @@
+:root { --paper:#F3F5FA; --surface:#FFFFFF; --ink:#18213A; --soft:#5E6780; --line:#D9DEEA; --navy:#25335A; --blue:#2F6FD0; --orange:#D9731F; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 72px; }
+h1, h2 { line-height: 1.2; color: var(--navy); }
+h1 { font-size: 38px; margin: 8px 0 16px; }
+h2 { font-size: 22px; margin: 40px 0 8px; }
+.eyebrow { color: var(--orange); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 20px 24px; margin: 24px 0; }
+a { color: var(--blue); }
+.soft { color: var(--soft); font-size: 15px; }
+nav { display:flex; gap:20px; margin-top:48px; font-size:15px; }
